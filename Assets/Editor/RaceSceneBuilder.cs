@@ -51,6 +51,7 @@ public static class RaceSceneBuilder
 
         var car=new GameObject("ORVYN GT - Player");
         car.transform.position=new Vector3(-28,1.15f,-24);
+        car.transform.rotation=Quaternion.Euler(0f,90f,0f);
         var rb=car.AddComponent<Rigidbody>();
         car.AddComponent<BoxCollider>().size=new Vector3(1.9f,.8f,4.2f);
         car.AddComponent<VehicleController>();
