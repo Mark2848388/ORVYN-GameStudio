@@ -71,6 +71,6 @@ public class VehicleController : MonoBehaviour
     {
         body.velocity = Vector3.zero;
         body.angularVelocity = Vector3.zero;
-        transform.SetPositionAndRotation(new Vector3(0, 1.2f, -2f), Quaternion.identity);
+        transform.SetPositionAndRotation(new Vector3(-28, 1.15f, -24), Quaternion.Euler(0f, 90f, 0f));
     }
 }
