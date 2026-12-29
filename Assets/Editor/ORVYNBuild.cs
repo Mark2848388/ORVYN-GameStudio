@@ -8,6 +8,14 @@ public static class ORVYNBuild
     public static void Build()
     {
         RaceSceneBuilder.CreateScene();
+        PlayerSettings.companyName = "ORVYN Labs";
+        PlayerSettings.productName = "ORVYN Racing";
+        PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.orvyn.racing");
+        if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
+        {
+            PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
+            PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
+        }
         string target = EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android ? "Android" : "Windows";
         string folder = Path.GetFullPath(Path.Combine("Builds", target));
         Directory.CreateDirectory(folder);
